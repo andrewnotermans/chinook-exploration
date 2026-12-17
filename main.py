@@ -10,7 +10,7 @@ def main() -> None:
     tables = explorer.list_tables()
     print(f"Tables de la base ({len(tables)}) :")
     for table_name in tables:
-        print(f"- {table_name}")
+        print(f"- {table_name}") 
 
     for table_name in ("Track", "Invoice"):
         print(f"\nColonnes de {table_name} :")
@@ -27,6 +27,7 @@ def main() -> None:
             print("Aucune valeur NULL.")
         else:
             print(report.to_string())
+
 
 
     
